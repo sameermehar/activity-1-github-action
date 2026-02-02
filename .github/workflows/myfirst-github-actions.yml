@@ -3,7 +3,7 @@ on: [push]
 
 jobs:
  run-shell-command:
-  runs on: ubuntu-latest
+  runs-on: ubuntu-latest
   steps:
-   name: Eco a string
-   run: echo "Hello! Welcome to Agentic DevSecOps"
+   - name: Eco a string
+     run: echo "Hello! Welcome to Agentic DevSecOps"
